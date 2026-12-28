@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TuTien | Fixed take review</title>
+<style>
+:root{color-scheme:dark;--bg:#14222a;--panel:#253840;--ink:#e5ede7;--muted:#a4b7b7;--accent:#e8cb85}
+*{box-sizing:border-box}body{background:var(--bg);color:var(--ink);font:15px system-ui;margin:0;padding:24px;max-width:1800px;margin-inline:auto}
+h1{font-size:23px;margin:0 0 5px;color:var(--accent)}h2{font-size:15px;margin:0 0 8px}.muted,small{color:var(--muted)}
+.layout{display:grid;grid-template-columns:minmax(248px,315px) minmax(0,1fr);gap:18px;margin-top:18px}
+section{border:1px solid #4b6265;border-radius:9px;background:var(--panel);padding:13px}
+label{display:block;margin:6px 0;color:var(--muted)}button,input,select{background:#172c33;border:1px solid #6a8788;color:var(--ink);border-radius:5px;padding:7px}
+button{cursor:pointer}button:hover{border-color:var(--accent)}input[type=range]{accent-color:var(--accent);padding:0}
+input[type=file]{width:100%;font-size:12px}.anchors{display:grid;grid-template-columns:1fr 1fr 1fr;gap:5px}
+.anchors label{font-size:12px}.anchors input{width:100%}.bar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:10px}
+#rawArt{width:100%;cursor:crosshair;border:1px solid #6a8788;background:#0f1b21}
+#review{width:100%;height:auto;display:block;background:#14202a;cursor:crosshair}
+#scrub{width:100%}#result{color:var(--accent);font-variant-numeric:tabular-nums;min-height:24px}
+@media(max-width:760px){body{padding:10px}.layout{grid-template-columns:1fr}}
+</style></head>
+<body>
+<h1>TU TIEN / CONCEPT MATCH REVIEW</h1>
+<div class="muted">Local frame browser · fixed geometry registration · no upload</div>
+<div class="layout">
+<aside>
+<section>
+<h2>1 / SOURCES</h2>
+<label>Art (PNG/JPEG/WebP)</label><input id="art" type="file" accept="image/*">
+<label>Numbered frames (up to 240 files, sorted names)</label><input id="frames" type="file" accept="image/png,image/jpeg,image/webp" multiple>
+<div id="sourceInfo" class="muted">Choose the native frames.</div>
+<h2 style="margin-top:14px">2 / RAW ART ANCHOR</h2>
+<canvas id="rawArt" width="280" height="158"></canvas>
+<small>Click the landmark in this thumbnail. For film click the motion panel. Enter measured corresponding length in original pixels.</small>
+<div class="anchors">
+<label>Art X<input id="ax" type="number" value="0" step=".1"></label>
+<label>Art Y<input id="ay" type="number" value="0" step=".1"></label>
+<label>Art len<input id="al" type="number" value="100" min=".1" step=".1"></label>
+<label>Film X<input id="fx" type="number" value="0" step=".1"></label>
+<label>Film Y<input id="fy" type="number" value="0" step=".1"></label>
+<label>Film len<input id="fl" type="number" value="100" min=".1" step=".1"></label>
+</div>
+<button id="apply" style="width:100%;margin-top:9px">Apply & lock translation + uniform scale</button>
+<output id="regInfo" class="muted">Registration not applied</output>
+<label>Frame rate <input id="fps" type="number" value="60" min="1" max="240" style="width:90px"></label>
+</section>
+</aside>
+<main>
+<section>
+<div class="bar" style="margin-top:0;margin-bottom:10px">
+<select id="mode" aria-label="comparison"><option value="pair">Side by side</option><option value="overlay">Blend</option><option value="wipe">Wipe</option><option value="film">Motion only</option><option value="art">Registered art</option></select>
+<label style="display:flex;gap:8px">Mix / wipe <input id="mix" type="range" min="0" max="100" value="50"></label>
+<output id="result">No take selected</output>
+</div>
+<canvas id="review" width="960" height="540"></canvas>
+<input id="scrub" aria-label="Frame" type="range" min="0" max="0" value="0">
+<div class="bar">
+<button id="prev">−1 frame</button><button id="play">Play</button><button id="next">+1 frame</button>
+<select id="speed"><option value="1">1×</option><option value=".5">0.5×</option><option value=".25">0.25×</option></select>
+<button id="first">Go first</button><button id="last">Go last</button>
+</div>
+<p class="muted">Reference stays still. Click inside the motion pane to set a candidate film point; only Apply updates the locked registration. Native screen frames are the evidence. Preview decoder may skip display frames during playback; step to inspect each individually.</p>
+</section>
+</main>
+</div>
+<script>
+"use strict";
+const el=x=>document.getElementById(x),raw=el("rawArt"),rv=el("review"),rx=raw.getContext("2d"),ctx=rv.getContext("2d");
+let art=null,files=[],frame=null,frameNo=0,nativeW=0,nativeH=0,locked={scale:1,tx:0,ty:0},pw=960,ph=540,artD=1,artX=0,artY=0;
+let running=false,playStart=0,playIndex=0,loading=0;
+const cache=new Map();
+function say(s){el("result").textContent=s;}
+function val(id){return Number(el(id).value)}
+function pause(){running=false;el("play").textContent="Play"}
+function clearCache(){for(const b of cache.values())b.close();cache.clear();frame=null}
+function validNum(n){return Number.isFinite(n)}
+async function bitmap(file){return await createImageBitmap(file)}
+el("art").addEventListener("change",async e=>{
+  pause();if(art)art.close();art=null;const f=e.target.files[0];if(!f)return;
+  try{art=await bitmap(f);artD=Math.min(raw.width/art.width,raw.height/art.height);artX=(raw.width-art.width*artD)/2;artY=(raw.height-art.height*artD)/2;
+    rx.fillStyle="#14222a";rx.fillRect(0,0,raw.width,raw.height);rx.drawImage(art,artX,artY,art.width*artD,art.height*artD);
+    el("ax").value=Math.round(art.width/2);el("ay").value=Math.round(art.height/2);draw();
+  }catch(err){say("Cannot decode concept: "+err.message)}
+});
+raw.addEventListener("click",e=>{
+  if(!art)return;const b=raw.getBoundingClientRect(),x=(e.clientX-b.left)*raw.width/b.width,y=(e.clientY-b.top)*raw.height/b.height;
+  el("ax").value=((x-artX)/artD).toFixed(1);el("ay").value=((y-artY)/artD).toFixed(1);
+});
+el("frames").addEventListener("change",async e=>{
+  pause();loading++;clearCache();nativeW=nativeH=0;files=[...e.target.files].filter(f=>/\.(png|jpe?g|webp)$/i.test(f.name)).sort((a,b)=>a.name.localeCompare(b.name,undefined,{numeric:true}));
+  if(!files.length||files.length>240){files=[];say("Select 1–240 numbered images");return}
+  el("scrub").max=files.length-1;el("scrub").value=0;
+  await loadAt(0,true);
+});
+async function loadAt(n,init=false){
+  if(!files.length)return;
+  n=Math.max(0,Math.min(files.length-1,n));const token=++loading;
+  try{
+    let b=cache.get(n);
+    if(!b){b=await bitmap(files[n]);if(token!==loading){b.close();return}
+      cache.set(n,b);
+      while(cache.size>5){const oldest=cache.keys().next().value;if(oldest===n)break;cache.get(oldest).close();cache.delete(oldest);}
+    }
+    if(token!==loading)return;
+    if(init||!nativeW){nativeW=b.width;nativeH=b.height;el("fx").value=Math.round(nativeW/2);el("fy").value=Math.round(nativeH/2);el("sourceInfo").textContent=files.length+" frames · "+nativeW+" × "+nativeH+" native pixels";}
+    if(b.width!==nativeW||b.height!==nativeH){pause();say("Frame size changed: "+files[n].name);return}
+    frame=b;frameNo=n;el("scrub").value=n;draw();
+  }catch(err){pause();say("Cannot decode "+files[n].name+": "+err.message)}
+}
+function apply(){
+  const x=val("ax"),y=val("ay"),l=val("al"),X=val("fx"),Y=val("fy"),L=val("fl");
+  if(![x,y,l,X,Y,L].every(validNum)||l<=0||L<=0){say("Invalid registration");return;}
+  locked={scale:L/l,tx:X-x*L/l,ty:Y-y*L/l};
+  el("regInfo").textContent="Locked scale "+locked.scale.toFixed(4)+" · shift ("+locked.tx.toFixed(1)+", "+locked.ty.toFixed(1)+")";draw();
+}
+el("apply").onclick=apply;
+function ref(x,alpha=1){
+  if(!art)return;const d=pw/nativeW;
+  ctx.save();ctx.beginPath();ctx.rect(x,0,pw,ph);ctx.clip();ctx.globalAlpha=alpha;
+  ctx.drawImage(art,x+locked.tx*d,locked.ty*d,art.width*locked.scale*d,art.height*locked.scale*d);ctx.restore();
+}
+function draw(){
+  if(!frame||!nativeW)return;
+  const mode=el("mode").value,amount=val("mix")/100;pw=Math.min(nativeW,950);ph=Math.max(1,Math.round(nativeH*pw/nativeW));
+  const double=mode==="pair";rv.width=double?2*pw:pw;rv.height=ph;
+  ctx.fillStyle="#273840";ctx.fillRect(0,0,rv.width,rv.height);
+  if(mode!=="art")ctx.drawImage(frame,double?pw:0,0,pw,ph);
+  if(mode==="pair"||mode==="art")ref(0);
+  if(mode==="overlay")ref(0,amount);
+  if(mode==="wipe"){ctx.save();ctx.beginPath();ctx.rect(0,0,pw*amount,ph);ctx.clip();ref(0);ctx.restore()}
+  say(files[frameNo].name+" · "+(frameNo+1)+"/"+files.length+" · "+(frameNo/Math.max(1,val("fps"))).toFixed(3)+"s");
+}
+rv.addEventListener("click",e=>{
+  if(!frame)return;const b=rv.getBoundingClientRect();let x=(e.clientX-b.left)*rv.width/b.width;
+  if(el("mode").value==="pair"){if(x<pw)return;x-=pw}
+  el("fx").value=(x*nativeW/pw).toFixed(1);el("fy").value=((e.clientY-b.top)*rv.height/b.height*nativeH/ph).toFixed(1);
+});
+function jump(i){pause();loadAt(i)}
+el("prev").onclick=()=>jump(frameNo-1);el("next").onclick=()=>jump(frameNo+1);
+el("first").onclick=()=>jump(0);el("last").onclick=()=>jump(files.length-1);
+el("scrub").oninput=e=>jump(+e.target.value);
+el("mode").onchange=draw;el("mix").oninput=draw;
+el("speed").onchange=()=>{playStart=performance.now();playIndex=frameNo};
+el("play").onclick=()=>{
+ if(running){pause();return}if(!files.length)return;
+ running=true;el("play").textContent="Pause";playStart=performance.now();playIndex=frameNo;requestAnimationFrame(playLoop)
+};
+let requested=-1;
+function playLoop(now){
+ if(!running)return;const i=Math.min(files.length-1,playIndex+Math.floor((now-playStart)*Math.max(1,val("fps"))*val("speed")/1000));
+ if(i!==requested){requested=i;loadAt(i)}
+ if(i===files.length-1){pause();requested=-1;return}requestAnimationFrame(playLoop)
+}
+window.addEventListener("keydown",e=>{if(["INPUT","SELECT","BUTTON"].includes(e.target.tagName))return;
+ if(e.key==="ArrowLeft"||e.key==="ArrowRight"){e.preventDefault();jump(frameNo+(e.key==="ArrowLeft"?-1:1))}
+});
+</script></body></html>

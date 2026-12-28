@@ -1,0 +1,3729 @@
+{
+  "version": 2,
+  "tickRate": 60,
+  "damageMin": 100,
+  "damageMax": 1000,
+  "moves": [
+    {
+      "id": "JAB_L",
+      "name": "Left straight",
+      "family": "Fists",
+      "durationTicks": 30,
+      "impactTick": 12,
+      "effector": "LeftHand",
+      "style": "Straight",
+      "power": 0.42,
+      "windupTick": 4,
+      "dustTick": 11,
+      "poses": [
+        {
+          "tick": 0,
+          "yaw": 0,
+          "lean": 0,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        },
+        {
+          "tick": 4,
+          "yaw": 15,
+          "lean": 0,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": -0.04,
+          "leftHand": {
+            "x": -0.34,
+            "y": 1.35,
+            "z": 0.25
+          },
+          "rightHand": {
+            "x": 0.26,
+            "y": 1.25,
+            "z": 0.4
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        },
+        {
+          "tick": 9,
+          "yaw": -13,
+          "lean": 0,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0.1,
+          "leftHand": {
+            "x": -0.23,
+            "y": 1.39,
+            "z": 0.62
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        },
+        {
+          "tick": 12,
+          "yaw": -24,
+          "lean": 9,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0.21,
+          "leftHand": {
+            "x": -0.12,
+            "y": 1.38,
+            "z": 0.95
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        },
+        {
+          "tick": 17,
+          "yaw": -17,
+          "lean": 0,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0.17,
+          "leftHand": {
+            "x": -0.18,
+            "y": 1.34,
+            "z": 0.74
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        },
+        {
+          "tick": 30,
+          "yaw": 0,
+          "lean": 0,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "CROSS_R",
+      "name": "Right straight",
+      "family": "Fists",
+      "durationTicks": 37,
+      "impactTick": 15,
+      "effector": "RightHand",
+      "style": "Straight",
+      "power": 0.65,
+      "windupTick": 7,
+      "dustTick": 12,
+      "poses": [
+        {
+          "tick": 0,
+          "yaw": 0,
+          "lean": 0,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        },
+        {
+          "tick": 7,
+          "yaw": -24,
+          "lean": 0,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": -0.1,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.35,
+            "y": 1.22,
+            "z": 0.17
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        },
+        {
+          "tick": 12,
+          "yaw": 16,
+          "lean": 0,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0.18,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.18,
+            "y": 1.33,
+            "z": 0.65
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        },
+        {
+          "tick": 15,
+          "yaw": 32,
+          "lean": 11,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0.28,
+          "leftHand": {
+            "x": -0.26,
+            "y": 1.3,
+            "z": 0.3
+          },
+          "rightHand": {
+            "x": 0.1,
+            "y": 1.37,
+            "z": 1.04
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        },
+        {
+          "tick": 20,
+          "yaw": 22,
+          "lean": 0,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0.22,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.19,
+            "y": 1.33,
+            "z": 0.72
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        },
+        {
+          "tick": 37,
+          "yaw": 0,
+          "lean": 0,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "HOOK_L",
+      "name": "Left crescent hook",
+      "family": "Fists",
+      "durationTicks": 40,
+      "impactTick": 17,
+      "effector": "LeftHand",
+      "style": "Hook",
+      "power": 0.7,
+      "windupTick": 9,
+      "dustTick": 15,
+      "poses": [
+        {
+          "tick": 0,
+          "yaw": 0,
+          "lean": 0,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        },
+        {
+          "tick": 9,
+          "yaw": 38,
+          "lean": 0,
+          "lift": 0,
+          "shiftX": -0.09,
+          "shiftZ": -0.06,
+          "leftHand": {
+            "x": -0.7,
+            "y": 1.31,
+            "z": 0.07
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        },
+        {
+          "tick": 14,
+          "yaw": 16,
+          "lean": 0,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0.1,
+          "leftHand": {
+            "x": -0.62,
+            "y": 1.38,
+            "z": 0.5
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        },
+        {
+          "tick": 17,
+          "yaw": -42,
+          "lean": 4,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0.18,
+          "leftHand": {
+            "x": 0.24,
+            "y": 1.38,
+            "z": 0.79
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        },
+        {
+          "tick": 22,
+          "yaw": -58,
+          "lean": 0,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0.12,
+          "leftHand": {
+            "x": 0.46,
+            "y": 1.29,
+            "z": 0.56
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        },
+        {
+          "tick": 40,
+          "yaw": 0,
+          "lean": 0,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "HOOK_R",
+      "name": "Right crescent hook",
+      "family": "Fists",
+      "durationTicks": 40,
+      "impactTick": 17,
+      "effector": "RightHand",
+      "style": "Hook",
+      "power": 0.72,
+      "windupTick": 9,
+      "dustTick": 15,
+      "poses": [
+        {
+          "tick": 0,
+          "yaw": 0,
+          "lean": 0,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        },
+        {
+          "tick": 9,
+          "yaw": -38,
+          "lean": 0,
+          "lift": 0,
+          "shiftX": 0.09,
+          "shiftZ": -0.06,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "rightHand": {
+            "x": 0.7,
+            "y": 1.31,
+            "z": 0.07
+          },
+          "leftFoot": {
+            "x": -0.23,
+            "y": 0.1,
+            "z": -0.2
+          },
+          "rightFoot": {
+            "x": 0.2,
+            "y": 0.1,
+            "z": 0.22
+          }
+        },
+        {
+          "tick": 14,
+          "yaw": -16,
+          "lean": 0,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0.1,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "rightHand": {
+            "x": 0.62,
+            "y": 1.38,
+            "z": 0.5
+          },
+          "leftFoot": {
+            "x": -0.23,
+            "y": 0.1,
+            "z": -0.2
+          },
+          "rightFoot": {
+            "x": 0.2,
+            "y": 0.1,
+            "z": 0.22
+          }
+        },
+        {
+          "tick": 17,
+          "yaw": 42,
+          "lean": 4,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0.18,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "rightHand": {
+            "x": -0.24,
+            "y": 1.38,
+            "z": 0.79
+          },
+          "leftFoot": {
+            "x": -0.23,
+            "y": 0.1,
+            "z": -0.2
+          },
+          "rightFoot": {
+            "x": 0.2,
+            "y": 0.1,
+            "z": 0.22
+          }
+        },
+        {
+          "tick": 22,
+          "yaw": 58,
+          "lean": 0,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0.12,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "rightHand": {
+            "x": -0.46,
+            "y": 1.29,
+            "z": 0.56
+          },
+          "leftFoot": {
+            "x": -0.23,
+            "y": 0.1,
+            "z": -0.2
+          },
+          "rightFoot": {
+            "x": 0.2,
+            "y": 0.1,
+            "z": 0.22
+          }
+        },
+        {
+          "tick": 40,
+          "yaw": 0,
+          "lean": 0,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "LIFT_R",
+      "name": "Rising fist",
+      "family": "Fists",
+      "durationTicks": 47,
+      "impactTick": 19,
+      "effector": "RightHand",
+      "style": "Rise",
+      "power": 0.78,
+      "windupTick": 11,
+      "dustTick": 18,
+      "poses": [
+        {
+          "tick": 0,
+          "yaw": 0,
+          "lean": 0,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        },
+        {
+          "tick": 11,
+          "yaw": -18,
+          "lean": 0,
+          "lift": -0.16,
+          "shiftX": 0,
+          "shiftZ": 0,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.31,
+            "y": 0.81,
+            "z": 0.19
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        },
+        {
+          "tick": 16,
+          "yaw": 12,
+          "lean": 0,
+          "lift": -0.06,
+          "shiftX": 0,
+          "shiftZ": 0.1,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.15,
+            "y": 1.09,
+            "z": 0.64
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        },
+        {
+          "tick": 19,
+          "yaw": 26,
+          "lean": -3,
+          "lift": 0.13,
+          "shiftX": 0,
+          "shiftZ": 0.15,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.08,
+            "y": 1.78,
+            "z": 0.79
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        },
+        {
+          "tick": 24,
+          "yaw": 18,
+          "lean": 0,
+          "lift": 0.08,
+          "shiftX": 0,
+          "shiftZ": 0.13,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.16,
+            "y": 1.85,
+            "z": 0.54
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        },
+        {
+          "tick": 47,
+          "yaw": 0,
+          "lean": 0,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "PALM_L",
+      "name": "Open palm thrust",
+      "family": "Palms",
+      "durationTicks": 42,
+      "impactTick": 17,
+      "effector": "LeftHand",
+      "style": "Straight",
+      "power": 0.68,
+      "windupTick": 9,
+      "dustTick": 16,
+      "poses": [
+        {
+          "tick": 0,
+          "yaw": 0,
+          "lean": 0,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        },
+        {
+          "tick": 9,
+          "yaw": 18,
+          "lean": 0,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": -0.07,
+          "leftHand": {
+            "x": -0.23,
+            "y": 1.23,
+            "z": 0.1
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        },
+        {
+          "tick": 14,
+          "yaw": -8,
+          "lean": 0,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0.14,
+          "leftHand": {
+            "x": -0.19,
+            "y": 1.19,
+            "z": 0.64
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        },
+        {
+          "tick": 17,
+          "yaw": -20,
+          "lean": 12,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0.26,
+          "leftHand": {
+            "x": -0.07,
+            "y": 1.23,
+            "z": 1.01
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        },
+        {
+          "tick": 22,
+          "yaw": -13,
+          "lean": 0,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0.17,
+          "leftHand": {
+            "x": -0.14,
+            "y": 1.2,
+            "z": 0.73
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        },
+        {
+          "tick": 42,
+          "yaw": 0,
+          "lean": 0,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "PALM_2",
+      "name": "Twin palm pulse",
+      "family": "Palms",
+      "durationTicks": 52,
+      "impactTick": 22,
+      "effector": "BothHands",
+      "style": "Burst",
+      "power": 0.92,
+      "windupTick": 14,
+      "dustTick": 21,
+      "poses": [
+        {
+          "tick": 0,
+          "yaw": 0,
+          "lean": 0,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        },
+        {
+          "tick": 14,
+          "yaw": 0,
+          "lean": 0,
+          "lift": -0.12,
+          "shiftX": 0,
+          "shiftZ": -0.15,
+          "leftHand": {
+            "x": -0.42,
+            "y": 1.16,
+            "z": 0.05
+          },
+          "rightHand": {
+            "x": 0.42,
+            "y": 1.16,
+            "z": 0.05
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        },
+        {
+          "tick": 19,
+          "yaw": 0,
+          "lean": 0,
+          "lift": -0.07,
+          "shiftX": 0,
+          "shiftZ": 0.14,
+          "leftHand": {
+            "x": -0.24,
+            "y": 1.21,
+            "z": 0.62
+          },
+          "rightHand": {
+            "x": 0.24,
+            "y": 1.21,
+            "z": 0.62
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        },
+        {
+          "tick": 22,
+          "yaw": 0,
+          "lean": 10,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0.34,
+          "leftHand": {
+            "x": -0.2,
+            "y": 1.28,
+            "z": 1.08
+          },
+          "rightHand": {
+            "x": 0.2,
+            "y": 1.28,
+            "z": 1.08
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        },
+        {
+          "tick": 27,
+          "yaw": 0,
+          "lean": 0,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0.27,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.22,
+            "z": 0.75
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.22,
+            "z": 0.75
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        },
+        {
+          "tick": 52,
+          "yaw": 0,
+          "lean": 0,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "BACKFIST_R",
+      "name": "Backfist arc",
+      "family": "Fists",
+      "durationTicks": 38,
+      "impactTick": 15,
+      "effector": "RightHand",
+      "style": "Hook",
+      "power": 0.54,
+      "windupTick": 7,
+      "dustTick": -1,
+      "poses": [
+        {
+          "tick": 0,
+          "yaw": 0,
+          "lean": 0,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        },
+        {
+          "tick": 7,
+          "yaw": -45,
+          "lean": 0,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": -0.03,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": -0.2,
+            "y": 1.32,
+            "z": 0.26
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        },
+        {
+          "tick": 12,
+          "yaw": -15,
+          "lean": 0,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0.12,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.27,
+            "y": 1.47,
+            "z": 0.65
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        },
+        {
+          "tick": 15,
+          "yaw": 44,
+          "lean": 0,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0.14,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.68,
+            "y": 1.34,
+            "z": 0.66
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        },
+        {
+          "tick": 20,
+          "yaw": 57,
+          "lean": 0,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0.1,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.6,
+            "y": 1.31,
+            "z": 0.16
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        },
+        {
+          "tick": 38,
+          "yaw": 0,
+          "lean": 0,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "HAMMER_R",
+      "name": "Falling fist",
+      "family": "Fists",
+      "durationTicks": 48,
+      "impactTick": 23,
+      "effector": "RightHand",
+      "style": "Down",
+      "power": 0.84,
+      "windupTick": 15,
+      "dustTick": 22,
+      "poses": [
+        {
+          "tick": 0,
+          "yaw": 0,
+          "lean": 0,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        },
+        {
+          "tick": 15,
+          "yaw": -20,
+          "lean": 0,
+          "lift": 0.08,
+          "shiftX": 0,
+          "shiftZ": 0,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.23,
+            "y": 1.98,
+            "z": 0.05
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        },
+        {
+          "tick": 20,
+          "yaw": 5,
+          "lean": 0,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0.1,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.16,
+            "y": 1.58,
+            "z": 0.72
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        },
+        {
+          "tick": 23,
+          "yaw": 18,
+          "lean": 13,
+          "lift": -0.13,
+          "shiftX": 0,
+          "shiftZ": 0.2,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.15,
+            "y": 1.1,
+            "z": 0.95
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        },
+        {
+          "tick": 28,
+          "yaw": 18,
+          "lean": 7,
+          "lift": -0.06,
+          "shiftX": 0,
+          "shiftZ": 0.15,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.22,
+            "y": 1.08,
+            "z": 0.66
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        },
+        {
+          "tick": 48,
+          "yaw": 0,
+          "lean": 0,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "ELBOW_R",
+      "name": "Compact elbow",
+      "family": "Close",
+      "durationTicks": 38,
+      "impactTick": 15,
+      "effector": "RightElbow",
+      "style": "Hook",
+      "power": 0.74,
+      "windupTick": 7,
+      "dustTick": 14,
+      "poses": [
+        {
+          "tick": 0,
+          "yaw": 0,
+          "lean": 0,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        },
+        {
+          "tick": 7,
+          "yaw": -44,
+          "lean": 0,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": -0.05,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.22,
+            "y": 1.34,
+            "z": -0.22
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        },
+        {
+          "tick": 12,
+          "yaw": -4,
+          "lean": 0,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0.16,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.08,
+            "y": 1.3,
+            "z": 0.12
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        },
+        {
+          "tick": 15,
+          "yaw": 38,
+          "lean": 10,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0.3,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": -0.24,
+            "y": 1.36,
+            "z": 0.16
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        },
+        {
+          "tick": 20,
+          "yaw": 52,
+          "lean": 0,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0.24,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": -0.14,
+            "y": 1.3,
+            "z": 0.18
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        },
+        {
+          "tick": 38,
+          "yaw": 0,
+          "lean": 0,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "KNEE_R",
+      "name": "Rising knee",
+      "family": "Close",
+      "durationTicks": 45,
+      "impactTick": 18,
+      "effector": "RightKnee",
+      "style": "Rise",
+      "power": 0.73,
+      "windupTick": 10,
+      "dustTick": 25,
+      "poses": [
+        {
+          "tick": 0,
+          "yaw": 0,
+          "lean": 0,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        },
+        {
+          "tick": 10,
+          "yaw": 0,
+          "lean": 0,
+          "lift": 0.02,
+          "shiftX": 0,
+          "shiftZ": -0.04,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.22,
+            "y": 0.21,
+            "z": -0.13
+          }
+        },
+        {
+          "tick": 15,
+          "yaw": 0,
+          "lean": 0,
+          "lift": 0.01,
+          "shiftX": 0,
+          "shiftZ": 0.12,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.17,
+            "y": 1.27,
+            "z": 0.4
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.19,
+            "y": 0.36,
+            "z": 0.32
+          }
+        },
+        {
+          "tick": 18,
+          "yaw": 0,
+          "lean": -8,
+          "lift": 0.03,
+          "shiftX": 0,
+          "shiftZ": 0.23,
+          "leftHand": {
+            "x": -0.22,
+            "y": 1.39,
+            "z": 0.36
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.16,
+            "y": 0.58,
+            "z": 0.47
+          }
+        },
+        {
+          "tick": 23,
+          "yaw": 0,
+          "lean": 0,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0.1,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.22,
+            "y": 0.38,
+            "z": 0.31
+          }
+        },
+        {
+          "tick": 45,
+          "yaw": 0,
+          "lean": 0,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "FRONT_R",
+      "name": "Front leg extension",
+      "family": "Kicks",
+      "durationTicks": 52,
+      "impactTick": 22,
+      "effector": "RightFoot",
+      "style": "Straight",
+      "power": 0.74,
+      "windupTick": 14,
+      "dustTick": 34,
+      "poses": [
+        {
+          "tick": 0,
+          "yaw": 0,
+          "lean": 0,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        },
+        {
+          "tick": 14,
+          "yaw": 0,
+          "lean": -9,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.31,
+            "y": 1.24,
+            "z": 0.28
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.21,
+            "y": 0.39,
+            "z": 0.19
+          }
+        },
+        {
+          "tick": 19,
+          "yaw": 0,
+          "lean": -16,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0.06,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.2,
+            "y": 0.79,
+            "z": 0.59
+          }
+        },
+        {
+          "tick": 22,
+          "yaw": 0,
+          "lean": -14,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0.14,
+          "leftHand": {
+            "x": -0.26,
+            "y": 1.32,
+            "z": 0.36
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.18,
+            "y": 1.02,
+            "z": 1.01
+          }
+        },
+        {
+          "tick": 27,
+          "yaw": 0,
+          "lean": 0,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0.05,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.2,
+            "y": 0.52,
+            "z": 0.52
+          }
+        },
+        {
+          "tick": 52,
+          "yaw": 0,
+          "lean": 0,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "SIDE_L",
+      "name": "Side leg extension",
+      "family": "Kicks",
+      "durationTicks": 60,
+      "impactTick": 24,
+      "effector": "LeftFoot",
+      "style": "Straight",
+      "power": 0.9,
+      "windupTick": 16,
+      "dustTick": 40,
+      "poses": [
+        {
+          "tick": 0,
+          "yaw": 0,
+          "lean": 0,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        },
+        {
+          "tick": 16,
+          "yaw": -58,
+          "lean": -5,
+          "lift": 0,
+          "shiftX": 0.06,
+          "shiftZ": 0,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.38,
+            "y": 0.46,
+            "z": 0.08
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        },
+        {
+          "tick": 21,
+          "yaw": -72,
+          "lean": -13,
+          "lift": 0,
+          "shiftX": 0.1,
+          "shiftZ": 0,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.3,
+            "y": 0.83,
+            "z": 0.57
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        },
+        {
+          "tick": 24,
+          "yaw": -86,
+          "lean": -14,
+          "lift": 0,
+          "shiftX": 0.08,
+          "shiftZ": 0.04,
+          "leftHand": {
+            "x": -0.4,
+            "y": 1.27,
+            "z": 0.2
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.17,
+            "y": 1.08,
+            "z": 1.02
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        },
+        {
+          "tick": 29,
+          "yaw": -62,
+          "lean": 0,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.32,
+            "y": 0.62,
+            "z": 0.61
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        },
+        {
+          "tick": 60,
+          "yaw": 0,
+          "lean": 0,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "ROUND_R",
+      "name": "Wide round kick",
+      "family": "Kicks",
+      "durationTicks": 60,
+      "impactTick": 23,
+      "effector": "RightFoot",
+      "style": "Hook",
+      "power": 0.9,
+      "windupTick": 15,
+      "dustTick": 41,
+      "poses": [
+        {
+          "tick": 0,
+          "yaw": 0,
+          "lean": 0,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        },
+        {
+          "tick": 15,
+          "yaw": -55,
+          "lean": 0,
+          "lift": 0,
+          "shiftX": -0.05,
+          "shiftZ": 0,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.42,
+            "y": 0.48,
+            "z": 0.08
+          }
+        },
+        {
+          "tick": 20,
+          "yaw": -18,
+          "lean": 0,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0.05,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.47,
+            "y": 1.23,
+            "z": 0.14
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.63,
+            "y": 0.88,
+            "z": 0.57
+          }
+        },
+        {
+          "tick": 23,
+          "yaw": 68,
+          "lean": -9,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0.11,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.39,
+            "y": 1.17,
+            "z": -0.1
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": -0.13,
+            "y": 0.95,
+            "z": 0.98
+          }
+        },
+        {
+          "tick": 28,
+          "yaw": 80,
+          "lean": 0,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": -0.48,
+            "y": 0.69,
+            "z": 0.46
+          }
+        },
+        {
+          "tick": 60,
+          "yaw": 0,
+          "lean": 0,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "LOW_R",
+      "name": "Low crescent kick",
+      "family": "Kicks",
+      "durationTicks": 44,
+      "impactTick": 17,
+      "effector": "RightFoot",
+      "style": "Hook",
+      "power": 0.57,
+      "windupTick": 9,
+      "dustTick": 27,
+      "poses": [
+        {
+          "tick": 0,
+          "yaw": 0,
+          "lean": 0,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        },
+        {
+          "tick": 9,
+          "yaw": -30,
+          "lean": 0,
+          "lift": -0.04,
+          "shiftX": 0,
+          "shiftZ": 0,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.46,
+            "y": 0.22,
+            "z": -0.07
+          }
+        },
+        {
+          "tick": 14,
+          "yaw": 8,
+          "lean": 0,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0.06,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.54,
+            "y": 0.27,
+            "z": 0.45
+          }
+        },
+        {
+          "tick": 17,
+          "yaw": 50,
+          "lean": 0,
+          "lift": -0.03,
+          "shiftX": 0,
+          "shiftZ": 0.12,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": -0.17,
+            "y": 0.34,
+            "z": 0.84
+          }
+        },
+        {
+          "tick": 22,
+          "yaw": 62,
+          "lean": 0,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": -0.31,
+            "y": 0.22,
+            "z": 0.5
+          }
+        },
+        {
+          "tick": 44,
+          "yaw": 0,
+          "lean": 0,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "SWEEP_L",
+      "name": "Ground sweep",
+      "family": "Kicks",
+      "durationTicks": 60,
+      "impactTick": 24,
+      "effector": "LeftFoot",
+      "style": "Sweep",
+      "power": 0.88,
+      "windupTick": 16,
+      "dustTick": 24,
+      "poses": [
+        {
+          "tick": 0,
+          "yaw": 0,
+          "lean": 0,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        },
+        {
+          "tick": 16,
+          "yaw": 52,
+          "lean": 0,
+          "lift": -0.24,
+          "shiftX": 0,
+          "shiftZ": 0,
+          "leftHand": {
+            "x": -0.36,
+            "y": 0.97,
+            "z": 0.32
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.48,
+            "y": 0.13,
+            "z": 0.0
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        },
+        {
+          "tick": 21,
+          "yaw": 14,
+          "lean": 0,
+          "lift": -0.3,
+          "shiftX": 0,
+          "shiftZ": 0.08,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.59,
+            "y": 0.13,
+            "z": 0.49
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        },
+        {
+          "tick": 24,
+          "yaw": -58,
+          "lean": 16,
+          "lift": -0.28,
+          "shiftX": 0,
+          "shiftZ": 0.13,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": 0.14,
+            "y": 0.13,
+            "z": 0.94
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        },
+        {
+          "tick": 29,
+          "yaw": -84,
+          "lean": 0,
+          "lift": -0.23,
+          "shiftX": 0,
+          "shiftZ": 0,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": 0.4,
+            "y": 0.12,
+            "z": 0.55
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        },
+        {
+          "tick": 60,
+          "yaw": 0,
+          "lean": 0,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "AXE_R",
+      "name": "Falling heel arc",
+      "family": "Kicks",
+      "durationTicks": 70,
+      "impactTick": 32,
+      "effector": "RightFoot",
+      "style": "Down",
+      "power": 0.94,
+      "windupTick": 24,
+      "dustTick": 47,
+      "poses": [
+        {
+          "tick": 0,
+          "yaw": 0,
+          "lean": 0,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        },
+        {
+          "tick": 24,
+          "yaw": -13,
+          "lean": -13,
+          "lift": 0.05,
+          "shiftX": 0,
+          "shiftZ": 0,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.2,
+            "y": 0.66,
+            "z": 0.34
+          }
+        },
+        {
+          "tick": 29,
+          "yaw": 3,
+          "lean": -18,
+          "lift": 0.09,
+          "shiftX": 0,
+          "shiftZ": 0,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.17,
+            "y": 1.67,
+            "z": 0.68
+          }
+        },
+        {
+          "tick": 32,
+          "yaw": 14,
+          "lean": -4,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0.1,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.14,
+            "y": 0.87,
+            "z": 1.01
+          }
+        },
+        {
+          "tick": 37,
+          "yaw": 21,
+          "lean": 6,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0.08,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.16,
+            "y": 0.32,
+            "z": 0.73
+          }
+        },
+        {
+          "tick": 70,
+          "yaw": 0,
+          "lean": 0,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "SPIN_R",
+      "name": "Turning back kick",
+      "family": "Kicks",
+      "durationTicks": 68,
+      "impactTick": 30,
+      "effector": "RightFoot",
+      "style": "Straight",
+      "power": 1.0,
+      "windupTick": 22,
+      "dustTick": 48,
+      "poses": [
+        {
+          "tick": 0,
+          "yaw": 0,
+          "lean": 0,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        },
+        {
+          "tick": 22,
+          "yaw": 113,
+          "lean": 0,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0,
+          "leftHand": {
+            "x": -0.39,
+            "y": 1.23,
+            "z": -0.08
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.32,
+            "y": 0.42,
+            "z": 0.05
+          }
+        },
+        {
+          "tick": 27,
+          "yaw": 158,
+          "lean": 7,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0.06,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.27,
+            "y": 0.81,
+            "z": 0.56
+          }
+        },
+        {
+          "tick": 30,
+          "yaw": 179,
+          "lean": 11,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0.1,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.09,
+            "y": 1.01,
+            "z": 1.05
+          }
+        },
+        {
+          "tick": 35,
+          "yaw": 224,
+          "lean": 0,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0.04,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": -0.25,
+            "y": 0.47,
+            "z": 0.55
+          }
+        },
+        {
+          "tick": 68,
+          "yaw": 0,
+          "lean": 0,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "JUMP_L",
+      "name": "Leaping leg strike",
+      "family": "Kicks",
+      "durationTicks": 72,
+      "impactTick": 30,
+      "effector": "LeftFoot",
+      "style": "Straight",
+      "power": 1.0,
+      "windupTick": 22,
+      "dustTick": 47,
+      "poses": [
+        {
+          "tick": 0,
+          "yaw": 0,
+          "lean": 0,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        },
+        {
+          "tick": 22,
+          "yaw": 0,
+          "lean": -2,
+          "lift": -0.1,
+          "shiftX": 0,
+          "shiftZ": -0.06,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.22,
+            "y": 0.19,
+            "z": 0.21
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        },
+        {
+          "tick": 27,
+          "yaw": 0,
+          "lean": -13,
+          "lift": 0.41,
+          "shiftX": 0,
+          "shiftZ": 0.2,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.97,
+            "z": 0.65
+          },
+          "rightFoot": {
+            "x": 0.22,
+            "y": 0.43,
+            "z": -0.12
+          }
+        },
+        {
+          "tick": 30,
+          "yaw": 0,
+          "lean": -12,
+          "lift": 0.48,
+          "shiftX": 0,
+          "shiftZ": 0.35,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.15,
+            "y": 1.3,
+            "z": 1.3
+          },
+          "rightFoot": {
+            "x": 0.22,
+            "y": 0.51,
+            "z": 0.05
+          }
+        },
+        {
+          "tick": 35,
+          "yaw": 0,
+          "lean": 0,
+          "lift": 0.28,
+          "shiftX": 0,
+          "shiftZ": 0.24,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.19,
+            "y": 0.71,
+            "z": 0.85
+          },
+          "rightFoot": {
+            "x": 0.21,
+            "y": 0.29,
+            "z": 0.08
+          }
+        },
+        {
+          "tick": 72,
+          "yaw": 0,
+          "lean": 0,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "STAMP_R",
+      "name": "Ground step strike",
+      "family": "Kicks",
+      "durationTicks": 54,
+      "impactTick": 22,
+      "effector": "RightFoot",
+      "style": "Burst",
+      "power": 0.92,
+      "windupTick": 14,
+      "dustTick": 22,
+      "poses": [
+        {
+          "tick": 0,
+          "yaw": 0,
+          "lean": 0,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        },
+        {
+          "tick": 14,
+          "yaw": 0,
+          "lean": -9,
+          "lift": 0.05,
+          "shiftX": 0,
+          "shiftZ": 0,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.22,
+            "y": 0.56,
+            "z": 0.34
+          }
+        },
+        {
+          "tick": 19,
+          "yaw": 0,
+          "lean": 0,
+          "lift": 0.08,
+          "shiftX": 0,
+          "shiftZ": 0.09,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.18,
+            "y": 0.61,
+            "z": 0.6
+          }
+        },
+        {
+          "tick": 22,
+          "yaw": 0,
+          "lean": 15,
+          "lift": -0.16,
+          "shiftX": 0,
+          "shiftZ": 0.3,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.13,
+            "y": 0.11,
+            "z": 0.75
+          }
+        },
+        {
+          "tick": 27,
+          "yaw": 0,
+          "lean": 0,
+          "lift": -0.19,
+          "shiftX": 0,
+          "shiftZ": 0.25,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.15,
+            "y": 0.11,
+            "z": 0.68
+          }
+        },
+        {
+          "tick": 54,
+          "yaw": 0,
+          "lean": 0,
+          "lift": 0,
+          "shiftX": 0,
+          "shiftZ": 0,
+          "leftHand": {
+            "x": -0.28,
+            "y": 1.28,
+            "z": 0.43
+          },
+          "rightHand": {
+            "x": 0.28,
+            "y": 1.23,
+            "z": 0.35
+          },
+          "leftFoot": {
+            "x": -0.2,
+            "y": 0.1,
+            "z": 0.22
+          },
+          "rightFoot": {
+            "x": 0.23,
+            "y": 0.1,
+            "z": -0.2
+          }
+        }
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "id": "C01",
+      "name": "Twin straight",
+      "moves": [
+        "JAB_L",
+        "CROSS_R"
+      ],
+      "gapTicks": 0
+    },
+    {
+      "id": "C02",
+      "name": "Arc return",
+      "moves": [
+        "HOOK_L",
+        "HOOK_R"
+      ],
+      "gapTicks": 0
+    },
+    {
+      "id": "C03",
+      "name": "Lift and palm",
+      "moves": [
+        "JAB_L",
+        "LIFT_R",
+        "PALM_L"
+      ],
+      "gapTicks": 0
+    },
+    {
+      "id": "C04",
+      "name": "Step and pulse",
+      "moves": [
+        "PALM_L",
+        "ELBOW_R",
+        "PALM_2"
+      ],
+      "gapTicks": 0
+    },
+    {
+      "id": "C05",
+      "name": "Hand to leg",
+      "moves": [
+        "JAB_L",
+        "CROSS_R",
+        "FRONT_R"
+      ],
+      "gapTicks": 0
+    },
+    {
+      "id": "C06",
+      "name": "Turning rhythm",
+      "moves": [
+        "LOW_R",
+        "ROUND_R",
+        "SPIN_R"
+      ],
+      "gapTicks": 0
+    },
+    {
+      "id": "C07",
+      "name": "Low to high",
+      "moves": [
+        "SWEEP_L",
+        "KNEE_R",
+        "AXE_R"
+      ],
+      "gapTicks": 0
+    },
+    {
+      "id": "C08",
+      "name": "Four-beat showcase",
+      "moves": [
+        "BACKFIST_R",
+        "HAMMER_R",
+        "SIDE_L",
+        "JUMP_L"
+      ],
+      "gapTicks": 0
+    }
+  ]
+}

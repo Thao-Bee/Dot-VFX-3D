@@ -1,0 +1,4 @@
+interface:
+  display_name: "TuTien VFX 3D"
+  short_description: "Build readable original Unity combat motion and effects"
+  default_prompt: "Use $tutien-vfx-3d to build one original combat effect for the TuTien Unity training arena and review it using matched camera views."
