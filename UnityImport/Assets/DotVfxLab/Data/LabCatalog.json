@@ -1,0 +1,373 @@
+{
+  "version": 1,
+  "tickRate": 60,
+  "startingHP": 200,
+  "startingEnergy": 100,
+  "aimDistance": 2.8,
+  "spells": [
+    {
+      "id": "TBC",
+      "name": "Thiết Bộ Chấn",
+      "requiredRoot": "Any",
+      "energy": "NguyenKhi",
+      "minRealm": "Pham",
+      "technique": "Body",
+      "masteries": [
+        {
+          "name": "Sơ thành",
+          "cost": 8,
+          "durationTicks": 60,
+          "hits": [
+            {
+              "warningTick": 0,
+              "impactTick": 16,
+              "recoveryTick": 35,
+              "damage": 18,
+              "style": "Body",
+              "radius": 1.3,
+              "offsetX": 0,
+              "offsetZ": 0
+            }
+          ]
+        },
+        {
+          "name": "Bán thành",
+          "cost": 13,
+          "durationTicks": 94,
+          "hits": [
+            {
+              "warningTick": 0,
+              "impactTick": 16,
+              "recoveryTick": 34,
+              "damage": 18,
+              "style": "Body",
+              "radius": 1.3,
+              "offsetX": 0,
+              "offsetZ": 0
+            },
+            {
+              "warningTick": 35,
+              "impactTick": 49,
+              "recoveryTick": 70,
+              "damage": 22,
+              "style": "Body",
+              "radius": 1.5,
+              "offsetX": 0,
+              "offsetZ": 0
+            }
+          ]
+        },
+        {
+          "name": "Đại thành",
+          "cost": 20,
+          "durationTicks": 152,
+          "hits": [
+            {
+              "warningTick": 0,
+              "impactTick": 16,
+              "recoveryTick": 34,
+              "damage": 18,
+              "style": "Body",
+              "radius": 1.3,
+              "offsetX": 0,
+              "offsetZ": 0
+            },
+            {
+              "warningTick": 35,
+              "impactTick": 49,
+              "recoveryTick": 68,
+              "damage": 22,
+              "style": "Body",
+              "radius": 1.5,
+              "offsetX": 0,
+              "offsetZ": 0
+            },
+            {
+              "warningTick": 69,
+              "impactTick": 94,
+              "recoveryTick": 124,
+              "damage": 34,
+              "style": "BodyHeavy",
+              "radius": 2.2,
+              "offsetX": 0,
+              "offsetZ": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TCL",
+      "name": "Thiên Cang Liên Trảm",
+      "requiredRoot": "Kim",
+      "energy": "LinhLuc",
+      "minRealm": "LuyenKhi",
+      "technique": "Sword",
+      "masteries": [
+        {
+          "name": "Sơ thành",
+          "cost": 10,
+          "durationTicks": 60,
+          "hits": [
+            {
+              "warningTick": 0,
+              "impactTick": 18,
+              "recoveryTick": 35,
+              "damage": 24,
+              "style": "SlashRight",
+              "radius": 1.65,
+              "offsetX": 0,
+              "offsetZ": 0
+            }
+          ]
+        },
+        {
+          "name": "Bán thành",
+          "cost": 17,
+          "durationTicks": 91,
+          "hits": [
+            {
+              "warningTick": 0,
+              "impactTick": 18,
+              "recoveryTick": 34,
+              "damage": 24,
+              "style": "SlashRight",
+              "radius": 1.65,
+              "offsetX": 0,
+              "offsetZ": 0
+            },
+            {
+              "warningTick": 35,
+              "impactTick": 48,
+              "recoveryTick": 68,
+              "damage": 27,
+              "style": "SlashLeft",
+              "radius": 1.75,
+              "offsetX": 0,
+              "offsetZ": 0
+            }
+          ]
+        },
+        {
+          "name": "Đại thành",
+          "cost": 27,
+          "durationTicks": 148,
+          "hits": [
+            {
+              "warningTick": 0,
+              "impactTick": 18,
+              "recoveryTick": 34,
+              "damage": 24,
+              "style": "SlashRight",
+              "radius": 1.65,
+              "offsetX": 0,
+              "offsetZ": 0
+            },
+            {
+              "warningTick": 35,
+              "impactTick": 48,
+              "recoveryTick": 68,
+              "damage": 27,
+              "style": "SlashLeft",
+              "radius": 1.75,
+              "offsetX": 0,
+              "offsetZ": 0
+            },
+            {
+              "warningTick": 69,
+              "impactTick": 94,
+              "recoveryTick": 118,
+              "damage": 40,
+              "style": "SlashHeavy",
+              "radius": 2.4,
+              "offsetX": 0,
+              "offsetZ": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "XVT",
+      "name": "Xích Viêm Trụ",
+      "requiredRoot": "Hoa",
+      "energy": "LinhLuc",
+      "minRealm": "LuyenKhi",
+      "technique": "Seal",
+      "masteries": [
+        {
+          "name": "Sơ thành",
+          "cost": 12,
+          "durationTicks": 100,
+          "hits": [
+            {
+              "warningTick": 0,
+              "impactTick": 31,
+              "recoveryTick": 62,
+              "damage": 28,
+              "style": "Fire",
+              "radius": 1.8,
+              "offsetX": 0,
+              "offsetZ": 0
+            }
+          ]
+        },
+        {
+          "name": "Bán thành",
+          "cost": 20,
+          "durationTicks": 135,
+          "hits": [
+            {
+              "warningTick": 0,
+              "impactTick": 28,
+              "recoveryTick": 50,
+              "damage": 26,
+              "style": "Fire",
+              "radius": 1.7,
+              "offsetX": 0,
+              "offsetZ": 0
+            },
+            {
+              "warningTick": 51,
+              "impactTick": 78,
+              "recoveryTick": 105,
+              "damage": 32,
+              "style": "Fire",
+              "radius": 2.1,
+              "offsetX": 0,
+              "offsetZ": 0
+            }
+          ]
+        },
+        {
+          "name": "Đại thành",
+          "cost": 30,
+          "durationTicks": 192,
+          "hits": [
+            {
+              "warningTick": 0,
+              "impactTick": 27,
+              "recoveryTick": 49,
+              "damage": 26,
+              "style": "Fire",
+              "radius": 1.7,
+              "offsetX": 0,
+              "offsetZ": 0
+            },
+            {
+              "warningTick": 50,
+              "impactTick": 76,
+              "recoveryTick": 101,
+              "damage": 32,
+              "style": "Fire",
+              "radius": 2.1,
+              "offsetX": 0,
+              "offsetZ": 0
+            },
+            {
+              "warningTick": 102,
+              "impactTick": 132,
+              "recoveryTick": 162,
+              "damage": 43,
+              "style": "FireHeavy",
+              "radius": 2.85,
+              "offsetX": 0,
+              "offsetZ": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "LATK",
+      "name": "Lôi Ấn Trảm Không",
+      "requiredRoot": "Loi",
+      "energy": "LinhLuc",
+      "minRealm": "LuyenKhi",
+      "technique": "Seal",
+      "masteries": [
+        {
+          "name": "Sơ thành",
+          "cost": 12,
+          "durationTicks": 80,
+          "hits": [
+            {
+              "warningTick": 0,
+              "impactTick": 27,
+              "recoveryTick": 48,
+              "damage": 28,
+              "style": "Lightning",
+              "radius": 1.5,
+              "offsetX": 0,
+              "offsetZ": 0
+            }
+          ]
+        },
+        {
+          "name": "Bán thành",
+          "cost": 20,
+          "durationTicks": 115,
+          "hits": [
+            {
+              "warningTick": 0,
+              "impactTick": 24,
+              "recoveryTick": 43,
+              "damage": 26,
+              "style": "Lightning",
+              "radius": 1.45,
+              "offsetX": -0.65,
+              "offsetZ": 0
+            },
+            {
+              "warningTick": 44,
+              "impactTick": 67,
+              "recoveryTick": 88,
+              "damage": 32,
+              "style": "Lightning",
+              "radius": 1.75,
+              "offsetX": 0.65,
+              "offsetZ": 0
+            }
+          ]
+        },
+        {
+          "name": "Đại thành",
+          "cost": 30,
+          "durationTicks": 164,
+          "hits": [
+            {
+              "warningTick": 0,
+              "impactTick": 24,
+              "recoveryTick": 43,
+              "damage": 26,
+              "style": "Lightning",
+              "radius": 1.45,
+              "offsetX": -0.8,
+              "offsetZ": 0
+            },
+            {
+              "warningTick": 44,
+              "impactTick": 67,
+              "recoveryTick": 88,
+              "damage": 32,
+              "style": "Lightning",
+              "radius": 1.75,
+              "offsetX": 0.8,
+              "offsetZ": 0
+            },
+            {
+              "warningTick": 89,
+              "impactTick": 119,
+              "recoveryTick": 137,
+              "damage": 42,
+              "style": "LightningHeavy",
+              "radius": 2.4,
+              "offsetX": 0,
+              "offsetZ": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
